@@ -10,6 +10,29 @@ A structured medical second opinion that makes you an informed patient: differen
 
 An **Agent Skill**: a `SKILL.md` file with instructions, plus helper files (`references/`, `scripts/`, `assets/`). It follows the open [Agent Skills](https://agentskills.io) format, so it works with any AI agent or LLM, not one vendor. The agent loads it only when your request matches. The skill's instructions are written in Arabic; the agent answers in your language.
 
+## Features
+
+- Screens for emergencies (red flags) first, every time.
+- Takes a structured history, then reasons through differentials like a medical board (several specialist viewpoints).
+- Explains lab results, imaging reports and medication questions, including interactions.
+- Tells you which tests to ask for, your treatment options and your rights as a patient with your health insurer.
+
+## Example prompts
+
+Just ask in plain language, in any language. For example:
+
+> I've had chest pain on and off for a week, what could it be?
+
+> Explain my blood test results: ...
+
+> Is it safe to take ibuprofen with my blood pressure medication?
+
+> My doctor suggested surgery, what questions should I ask?
+
+## What you get
+
+A structured answer: urgency, likely explanations, what to ask your doctor, and next steps.
+
 ## Install
 
 **Any coding agent** (Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf and more), one command:
@@ -44,6 +67,8 @@ MIT. DICOM scripts and database-lookup references adapted from [K-Dense-AI/scien
 <div dir="rtl">
 
 ## بالعربي
+
+رأي طبي تاني منظّم: بتفحص علامات الخطر أول شي، وبتشرح التحاليل والأدوية والخيارات وحقوقك. ما بتغني عن الطبيب.
 
 هاي سكل (Agent Skill) بتشتغل مع أي وكيل ذكاء اصطناعي أو أي LLM، مو بس Claude. ركّبها بأمر واحد: `npx skills add ahmadabushaar/medical-second-opinion-assistant-Skill`، أو انسخ محتوى `SKILL.md` كتعليمات للموديل اللي بتستعملو.
 
